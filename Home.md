@@ -1,3 +1,4 @@
+# Python QSAR Pipeline for Screening of novel KRAS Protein-Protein Interaction Inhibitors
 This project was inspired by the pubication RSC Med. Chem., 2024, 15,
 1392 by Duo _et al_., which can be found here:
 https://pubs.rsc.org/en/content/articlelanding/2024/md/d4md00063c
