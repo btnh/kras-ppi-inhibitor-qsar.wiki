@@ -18,7 +18,18 @@ My colleage Sascha Koller and I decided to extract quantitative structure activi
 We washed the molecular structures of the library in KNIME and manually curated the assay data. We decided to use IC_{50} values of a nucleotide exchange assay as target values for the employed regression algorithms. The assay protocol can be found in this publication by Benary _et al_.: RSC Adv.,2025, 15, 883 (DOI: 10.1039/D4RA08503E).
 The in-house library was extended using SAR information of known, non-covalent KRAS PPIIs from the ChEMBL34 database. The structures were washed and the assay data cleaned analogous to our in-house library. TSNE plots of our in-house library and the in-house+ChEMBL-extension libraries are shown below:
 
-The plots highlight that the ChEMBL extension added a significant number of highly active KRAS PPIIs to the combined library. By combining the training dataset was extended from 603 to 917 structures.
+The plots highlight that the ChEMBL extension added a significant number of highly active KRAS PPIIs to the combined library. By combining the training dataset was extended from 603 to 917 structures. The training data is not included in this project.
+The libraries for activity values were predicted with the developed QSAR model were downloaded from several sources:
+* ChEMBL34: https://chembl.gitbook.io/chembl-interface-documentation/downloads
+* Enamine Screening: https://enamine.net/compound-collections/screening-collection
+* Enamine PPI: https://enamine.net/compound-libraries/targeted-libraries/ppi-library
+* BMS300k: https://www.chemdiv.com/catalog/diversity-libraries/bemis-murcko-clustering-library/
+* iPPI: https://ippidb.pasteur.fr/
+* ReinventPPI: https://github.com/ohuelab/iPPI-REINVENT
+* npatlas: https://www.npatlas.org/
+
+Additionally a library of all achiral cyclic tetrapeptides from 20 proteinogenic amino acids was generated in KNIME. A library of click cyclic tetrapeptides was genertaed analogously.
+
 ### Feature selection
 
 
